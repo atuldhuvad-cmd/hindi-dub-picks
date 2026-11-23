@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "items": [
     {
       "title": "Panchayat",
@@ -1141,8 +1141,7 @@
       "origin": "India (Hindi)",
       "platform": "Netflix",
       "imdbId": "tt39139925",
-      "year": 2026,
-      "new": true
+      "year": 2026
     },
     {
       "title": "Superboys of Malegaon",
@@ -1154,8 +1153,7 @@
       "origin": "India (Hindi)",
       "platform": "Prime Video",
       "imdbId": "tt28007064",
-      "year": 2025,
-      "new": true
+      "year": 2025
     },
     {
       "title": "Khakee: The Bengal Chapter",
@@ -1167,8 +1165,7 @@
       "origin": "India (N/A)",
       "platform": "Netflix",
       "imdbId": "tt34569030",
-      "year": 2025,
-      "new": true
+      "year": 2025
     }
   ]
 }
